@@ -90,3 +90,19 @@ Atualmente, o projeto está na fase de desenvolvimento do sistema com base em me
 - Correção da Apresentação (3h)
 - Ensaios da Apresentação Final (1h)
 - Apresentação Final do Pitch para parceiros da Residência (2h)
+
+## Novembro (18h)
+
+### Semana de 01/11 a 07/11 (6h)
+- Implementações da semana (6h)
+  - Organização da documentação
+  - Testes manuais, testes de frontend, organização dos testes automatizados
+
+### Semana de 08/11 a 14/11 (6h)
+- Refatoração e melhorias do código (6h)
+
+### Semana de 15/11 a 21/11 (3h)
+- Estudos sobre riscos de trombose com ML (3h)
+
+### Semana de 22/11 a 28/11 (3h)
+- Estudos sobre riscos de trombose com ML (3h)
