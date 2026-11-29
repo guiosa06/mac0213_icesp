@@ -71,7 +71,7 @@ Atualmente, o projeto está na fase de desenvolvimento do sistema com base em me
   
 - Apresentação para Dra. Renata (1h)
 
-## Semana dia 27/09 - 03/10 (4h)
+### Semana dia 27/09 - 03/10 (4h)
 - Confecção do Roadmap Tecnológico (2h)
 - Discussão sobre Pitch (2h)
 
